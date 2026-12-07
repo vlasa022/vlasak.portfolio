@@ -1,8 +1,8 @@
 ---
-title: "GEOG 5541: Final Project"
+title: "Cultural Resources Risk Assessment: Impacts of Coastal Erosion on Alaska's National Register of Historic Places"
 subtitle: "Remote Sensing & Radar Analysis"
 layout: page
 hide: true
 ---
 
-Write your project details, methodology, and results here.
+Currently working on this project for GEOG 5541.
