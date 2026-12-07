@@ -1,22 +1,25 @@
 ---
 title: Reading List
-subtitle: a list of books I read
+subtitle: self-proclaimed sci-fi and fantasy enthusiast...
 layout: page
 icon: fa-book
 order: 2
 ---
 
-I love books! Here are some I'm reading now:
+### Currently Reading
 
-1. Robert Burton: *The Anatomy of Melancholy*
-2. Robert Musil: *The Man Without Qualities*
-3. Kazuo Ishiguro: *The Unconsoled*
-4. Malcolm Lowry: *Under the Volcano*
-5. Virginia Woolf: *The Waves*
-6. James Joyce: *Finnegans Wake*
-7. Thomas Wolfe: *Look Homeward, Angel*
-8. William Thackeray: *Pendennis*
-9. Karl Marx: *Capital*
-10. James Woodforde: *The Diary of A Country Parson*
+* *Wind and Truth* by Brandon Sanderson
+* *The Last Contract of Isako* by Fonda Lee
+* *Alchemised* by SenLinYu
 
-source: [The Guardian](https://www.theguardian.com/books/booksblog/2011/jan/04/best-boring-books)
+### Recently Finished
+
+* *Oathbringer* by Brandon Sanderson
+* *Kaikeyi* by Vaishnavi Patel
+* *Martyr!* by Kaveh Akbar
+
+### All-Time Favorites
+
+* *On Earth We're Briefly Gorgeous* by Ocean Vuong
+* *This Is How You Lose the Time War* by Amal El-Mohtar and Max Gladstone
+* *Warbreaker* by Brandon Sanderson
