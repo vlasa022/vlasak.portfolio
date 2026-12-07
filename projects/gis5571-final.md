@@ -1,8 +1,8 @@
 ---
-title: "GIS 5571: Final Project"
-subtitle: "Remote Sensing & Radar Analysis"
+title: "Polar Sea Ice Extent Automation Tool using Sentinel and Landsat Imagery"
+subtitle: "Satellite Imagery Analysis; Tool Design and Task Automation"
 layout: page
 hide: true
 ---
 
-Write your project details, methodology, and results here.
+Currently working on this project for GIS 5571.
