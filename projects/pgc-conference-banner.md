@@ -18,19 +18,19 @@ hide: true
   <!-- Right Column: Project Details -->
   <div style="flex: 2 1 350px;">
     <h3>Project Overview</h3>
-    <p>Designed a large-format vertical conference banner (approximately 81" &times; 33") for the Polar Geospatial Center (PGC) to showcase Antarctic research and field operations. Following PGC's visual style guidelines, the layout pairs soft, cohesive colors and clean, rounded typography with high-resolution imagery to engage conference attendees from a distance while highlighting PGC's scientific support mission.</p>
+    <p>Designed a large-format vertical conference banner (approximately 81" &times; 33") for the Polar Geospatial Center (PGC) to showcase the public Arctic and Antarctic data PGC offers, including historic aerial imagery, high-resolution DEMs, a robust map library, etc. Following PGC's visual style guidelines, the layout pairs soft, cohesive colors and clean, rounded typography with high-resolution imagery to engage conference attendees from a distance while highlighting PGC's scientific-support mission.</p>
 
     <h3>Cartographic &amp; 3D Visualization Workflow</h3>
     <ul>
-      <li><strong>3D Terrain &amp; Georeferencing:</strong> Georeferenced historical PGC aerial imagery records over a section of the <strong>Sentinel Range in the Ellsworth Mountains, Antarctica</strong>, and built an oblique 3D scene in <strong>ArcGIS Pro</strong> to highlight the region's dramatic alpine relief.</li>
+      <li><strong>3D Terrain &amp; Georeferencing:</strong> Georeferenced historical PGC aerial imagery records over a section of the Sentinel Range in the Ellsworth Mountains, Antarctica, and built an oblique 3D scene in ArcGIS Pro to highlight the region's dramatic alpine relief.</li>
       <li><strong>Custom Projection &amp; Orientation:</strong> Configured customized coordinate projection parameters in ArcGIS Pro to achieve the exact visual orientation and perspective required for the vertical banner layout.</li>
-      <li><strong>On-Ice Field Imagery:</strong> Curated public-use background photography from the <strong>U.S. Antarctic Program (USAP) Photo Library</strong> alongside field deployment photos captured by PGC personnel on the ice.</li>
-      <li><strong>Large-Format Print Production:</strong> Verified and resampled all raster, map, and photographic assets to exceed <strong>300 DPI</strong> at full 81" &times; 33" print scale to ensure crisp linework, legibility, and zero pixelation.</li>
+      <li><strong>On-Ice Field Imagery:</strong> Curated public-use background photography from the U.S. Antarctic Program (USAP) Photo Library alongside field deployment photos captured by PGC personnel on the ice.</li>
+      <li><strong>Large-Format Print Production:</strong> Verified and resampled all raster, map, and photographic assets to exceed 300 DPI at full 81" &times; 33" print scale to ensure crisp linework, legibility, and zero pixelation.</li>
     </ul>
 
     <h3>Tools &amp; Data Sources</h3>
-    <p><strong>Software:</strong> ArcGIS Pro (3D Scene &amp; Layout), Adobe Creative Suite<br>
-    <strong>Data &amp; Imagery:</strong> PGC Georeferenced Aerial Imagery Records, USAP Photo Library, PGC Field Deployment Photography</p>
+    <p><strong>Software:</strong> ArcGIS Pro (Georeferencing, 3D Scene &amp; Layout), Adobe Creative Suite<br>
+    <strong>Data &amp; Imagery:</strong> PGC Aerial Imagery Records, USAP Photo Library, PGC Field Deployment Photography</p>
   </div>
 
 </div>
