@@ -18,7 +18,7 @@ hide: true
   <!-- Right Column: Project Details -->
   <div style="flex: 2 1 350px;">
     <h3>Project Overview</h3>
-    <p>Designed a large-format vertical conference banner (approximately 81" &times; 33") for the Polar Geospatial Center (PGC) to showcase the public Arctic and Antarctic data PGC offers, including historic aerial imagery, high-resolution DEMs, and a robust map library. Following PGC's visual style guidelines, the layout pairs soft, cohesive colors and clean, rounded typography with high-resolution imagery to engage conference attendees from a distance while highlighting PGC's scientific-support mission.</p>
+    <p>Designed a large-format vertical conference banner (approximately 81" &times; 33") for the Polar Geospatial Center (PGC) to showcase the variety Arctic and Antarctic data PGC makes publicly available, including historic aerial imagery, high-resolution DEMs, and a robust map library. Following PGC's visual style guidelines, the layout pairs soft, cohesive colors and clean, rounded typography with high-resolution imagery to engage conference attendees from a distance while highlighting PGC's scientific-support mission.</p>
 
     <h3>Cartographic &amp; 3D Visualization Workflow</h3>
     <ul>
