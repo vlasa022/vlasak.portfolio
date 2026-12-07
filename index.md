@@ -4,6 +4,6 @@
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 layout: home
 title: My Great Homepage
-icon: fa-home
+icon: fa-compass
 order: 1
 ---
