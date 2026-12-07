@@ -1,6 +1,6 @@
 ---
 title: Reading List
-subtitle: self-proclaimed sci-fi and fantasy enthusiast...
+subtitle: Self-proclaimed sci-fi and fantasy enthusiast...
 layout: page
 icon: fa-book
 order: 2
