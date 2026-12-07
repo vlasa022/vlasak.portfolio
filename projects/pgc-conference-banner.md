@@ -1,5 +1,5 @@
 ---
-title: "Polar Geospatial Center: Conference Banner Deisgn"
+title: "Polar Geospatial Center: Conference Banner Design"
 subtitle: "Cartographic and Visual Design"
 layout: page
 hide: true
@@ -10,7 +10,7 @@ hide: true
   <!-- Left Column: Conference Banner Photo -->
   <div style="flex: 1 1 320px; max-width: 420px;">
     <a href="{{ '/assets/images/final_print4_reduced_size.jpg' | relative_url }}" target="_blank">
-      <img src="{{ '/assets/images/final_print4_reduced_size.jpg' | relative_url }}" alt="Polar Geospatial Center Conference Banner Design" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block;" />
+      <img src="{{ '/assets/images/final_print4_reduced_size.jpg' | relative_url }}" alt="Polar Geospatial Center Conference Banner Design featuring the Sentinel Range in the Ellsworth Mountains" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block;" />
     </a>
     <p style="font-size: 0.8em; color: #777; text-align: center; margin-top: 0.6em;">Click banner to view full resolution</p>
   </div>
@@ -18,14 +18,19 @@ hide: true
   <!-- Right Column: Project Details -->
   <div style="flex: 2 1 350px;">
     <h3>Project Overview</h3>
-    <p>Write your summary of the conference banner here—including the conference audience, what Polar Geospatial Center (PGC) datasets or imagery were featured, and your design goals.</p>
+    <p>Designed a large-format vertical conference banner (approximately 81" &times; 33") for the Polar Geospatial Center (PGC) to showcase Antarctic research and field operations. Following PGC's visual style guidelines, the layout pairs soft, cohesive colors and clean, rounded typography with high-resolution imagery to engage conference attendees from a distance while highlighting PGC's scientific support mission.</p>
 
-    <h3>Design &amp; Cartographic Workflow</h3>
+    <h3>Cartographic &amp; 3D Visualization Workflow</h3>
     <ul>
-      <li><strong>Data &amp; Imagery:</strong> Describe any Arctic/Antarctic satellite imagery, DEMs, or basemaps used.</li>
-      <li><strong>Tools Used:</strong> ArcGIS Pro, Adobe Illustrator, etc.</li>
-      <li><strong>Visual Hierarchy:</strong> Explain how you balanced large-format print legibility, color contrast, and branding.</li>
+      <li><strong>3D Terrain &amp; Georeferencing:</strong> Georeferenced historical PGC aerial imagery records over a section of the <strong>Sentinel Range in the Ellsworth Mountains, Antarctica</strong>, and built an oblique 3D scene in <strong>ArcGIS Pro</strong> to highlight the region's dramatic alpine relief.</li>
+      <li><strong>Custom Projection &amp; Orientation:</strong> Configured customized coordinate projection parameters in ArcGIS Pro to achieve the exact visual orientation and perspective required for the vertical banner layout.</li>
+      <li><strong>On-Ice Field Imagery:</strong> Curated public-use background photography from the <strong>U.S. Antarctic Program (USAP) Photo Library</strong> alongside field deployment photos captured by PGC personnel on the ice.</li>
+      <li><strong>Large-Format Print Production:</strong> Verified and resampled all raster, map, and photographic assets to exceed <strong>300 DPI</strong> at full 81" &times; 33" print scale to ensure crisp linework, legibility, and zero pixelation.</li>
     </ul>
+
+    <h3>Tools &amp; Data Sources</h3>
+    <p><strong>Software:</strong> ArcGIS Pro (3D Scene &amp; Layout), Adobe Creative Suite<br>
+    <strong>Data &amp; Imagery:</strong> PGC Georeferenced Aerial Imagery Records, USAP Photo Library, PGC Field Deployment Photography</p>
   </div>
 
 </div>
