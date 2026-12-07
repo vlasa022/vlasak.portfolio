@@ -2,7 +2,7 @@
 title: Certificates and Awards
 layout: page
 icon: fa-award
-order: 4
+order: 5
 ---
 
 ### Certifications
