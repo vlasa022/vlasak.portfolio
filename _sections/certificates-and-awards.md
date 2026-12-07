@@ -7,9 +7,7 @@ order: 5
 
 ### Certifications
 
-**NASA ARSET:** Harnessing NISAR: Next-Generation Radar Observations for Earth Applications
-
-**ESRI Academy:** Transcript for ~25 ESRI Academy Training Courses
+**NASA ARSET:** Harnessing NISAR: Next-Generation Radar Observations for Earth Applications<br>**ESRI Academy:** Transcript for ~25 ESRI Academy Training Courses
 
 ### Awards & Honors
 
