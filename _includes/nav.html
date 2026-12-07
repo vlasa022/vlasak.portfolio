@@ -20,22 +20,14 @@
         {%- else -%}
           {%- assign _class = 'icon' -%}
         {%- endif -%}
-        {%- comment -%}<!-- page.url (no underscore) is the url of the current page-->{%- endcomment -%}
-        {%- assign _sections = site.sections | sort: 'order' -%}
-        {%- for _section in _sections -%}
-          {%- unless _section.hide -%}
-            {%- capture _title -%}{{- _section.title | default: _section.id -}}{%- endcapture -%}
-            {%- capture _slug -%}{{- _title | slugify -}}{%- endcapture -%}
-            {%- if page.layout == 'home' -%}
-              <li><a href="#{{- _slug -}}" id="{{- _slug -}}-link" class="scrolly"><span class="icon fa-{{- _section.icon | default: 'file' }}">{{- _title -}}</span></a></li>
-            {%- else -%}
-              <li><a href="{{ '/' | relative_url }}#{{- _slug -}}" id="{{- _slug -}}-link"><span class="icon fa-{{- _section.icon | default: 'file' }}">{{- _title -}}</span></a></li>
-            {%- endif -%}
-          {%- endunless -%}
-        {%- endfor -%}
+        {%- if page.url == _page.url -%}
+          <li><a href="#{{- _slug -}}" id="{{- _slug -}}-link" class="active"><span class="{{ _class }} {{ _icon }}">{{- _title -}}</span></a></li>
+        {%- else -%}
+          <li><a href="{{- _page.url | relative_url -}}" id="{{- _slug -}}-link"><span class="{{ _class }} {{ _icon }}">{{- _title -}}</span></a></li>
+        {%- endif -%}
       {%- endfor -%}
     {%- endunless -%}
-    {%- assign _sections = include.section_items | where_exp: "section", "section.hide != true" -%}
+    {%- assign _sections = site.sections | where_exp: "section", "section.hide != true" | sort: 'order' -%}
     {%- if _pages[0] and _sections[0] -%}<hr>{%- endif -%}
     {%- unless _sections == null -%}
       {%- for _sect in _sections -%}
@@ -49,7 +41,11 @@
         {%- else -%}
           {%- assign _class = 'icon' -%}
         {%- endif -%}
-        <li><a href="#{{- _slug -}}" id="{{- _slug -}}-link" class="scrolly"><span class="{{ _class }} {{ _icon }}">{{- _title -}}</span></a></li>
+        {%- if page.layout == 'home' -%}
+          <li><a href="#{{- _slug -}}" id="{{- _slug -}}-link" class="scrolly"><span class="{{ _class }} {{ _icon }}">{{- _title -}}</span></a></li>
+        {%- else -%}
+          <li><a href="{{ '/' | relative_url }}#{{- _slug -}}" id="{{- _slug -}}-link"><span class="{{ _class }} {{ _icon }}">{{- _title -}}</span></a></li>
+        {%- endif -%}
       {%- endfor -%}
     {%- endunless -%}
   </ul>
