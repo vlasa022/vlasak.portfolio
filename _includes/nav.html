@@ -21,17 +21,18 @@
           {%- assign _class = 'icon' -%}
         {%- endif -%}
         {%- comment -%}<!-- page.url (no underscore) is the url of the current page-->{%- endcomment -%}
-        {%- if _page.url == page.url -%}
-          <li><a href="#" id="{{- _slug -}}" class="active">
-            <span class="{{ _class }} {{ _icon }}">{{- _title -}}</span>
-          </a></li>
-        {%- elsif _page.url -%}
-          <li><a href="{{- _page.url | absolute_url -}}" id="{{- _slug -}}-link">
-            <span class="{{ _class }} {{ _icon }}">{{- _title -}}</span>
-          </a></li>
-        {%- else -%}
-          <li><a href="{{- '/' | absolute_url -}}" id="broken-link"><span class="icon fa-unlink">[broken link]</span></a></li>
-        {%- endif -%}
+        {%- assign _sections = site.sections | sort: 'order' -%}
+        {%- for _section in _sections -%}
+          {%- unless _section.hide -%}
+            {%- capture _title -%}{{- _section.title | default: _section.id -}}{%- endcapture -%}
+            {%- capture _slug -%}{{- _title | slugify -}}{%- endcapture -%}
+            {%- if page.layout == 'home' -%}
+              <li><a href="#{{- _slug -}}" id="{{- _slug -}}-link" class="scrolly"><span class="icon fa-{{- _section.icon | default: 'file' }}">{{- _title -}}</span></a></li>
+            {%- else -%}
+              <li><a href="{{ '/' | relative_url }}#{{- _slug -}}" id="{{- _slug -}}-link"><span class="icon fa-{{- _section.icon | default: 'file' }}">{{- _title -}}</span></a></li>
+            {%- endif -%}
+          {%- endunless -%}
+        {%- endfor -%}
       {%- endfor -%}
     {%- endunless -%}
     {%- assign _sections = include.section_items | where_exp: "section", "section.hide != true" -%}
