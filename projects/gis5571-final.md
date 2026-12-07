@@ -1,5 +1,5 @@
 ---
-title: NISAR Satellite Data for Coastal Erosion Detection
+title: GIS 5571: Final Project
 subtitle: Remote Sensing & Radar Analysis
 layout: page
 hide: true
