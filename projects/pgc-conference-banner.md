@@ -25,7 +25,7 @@ hide: true
       <li style="margin-bottom: 0.45em;"><strong>3D Terrain &amp; Georeferencing:</strong> Georeferenced historical aerial imagery records, hosted online by PGC, over a section of the Sentinel Range in the Ellsworth Mountains, Antarctica. Built an oblique 3D scene in ArcGIS Pro using sky-model hillshading to render soft, realistic diffuse lighting across the upper terrain and highlight the region's dramatic alpine relief.</li>
       <li style="margin-bottom: 0.45em;"><strong>Custom Projection &amp; Orientation:</strong> Configured customized coordinate projection parameters in ArcGIS Pro to achieve the exact visual orientation and perspective required for the vertical banner layout. Reprojected and cropped the underlying DEM raster to match the aerial imagery extent at the new, rotated projection to eliminate jagged, pixelated edges in the final product.</li>
       <li style="margin-bottom: 0.45em;"><strong>On-Ice Field Imagery:</strong> Curated public-use background photography from the U.S. Antarctic Program (USAP) Photo Library alongside field deployment photos captured by PGC personnel on the ice.</li>
-      <li style="margin-bottom: 0.2em;"><strong>Large-Format Print Production:</strong> Verified and resampled all map and photographic assets to equal or exceed 300 DPI for the full 81" &times; 33" print scale to ensure crisp linework, legibility, and zero pixelation.</li>
+      <li style="margin-bottom: 0.2em;"><strong>Large-Format Print Production:</strong> Verified that all map and photographic assets equal or exceed 300 DPI for the full 81" &times; 33" print scale to ensure crisp linework, legibility, and zero pixelation.</li>
     </ul>
 
     <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Tools &amp; Data Sources</h3>
