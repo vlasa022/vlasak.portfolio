@@ -1,7 +1,7 @@
 ---
 title: "Polar Sea Ice Extent Automation Tool using Sentinel and Landsat Imagery"
 subtitle: "Satellite Imagery Analysis; Tool Design and Task Automation"
-layout: page
+layout: project
 hide: true
 ---
 
