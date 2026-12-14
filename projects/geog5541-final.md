@@ -1,7 +1,7 @@
 ---
 title: "Environmental Risk Assessment for Alaska's National Register of Historic Places"
 subtitle: "Remote Sensing & Radar Analysis"
-layout: page
+layout: project
 hide: true
 ---
 
