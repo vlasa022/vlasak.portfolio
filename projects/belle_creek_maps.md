@@ -1,7 +1,7 @@
 ---
 title: "Maps for National Register of Historic Places Application: Belle Creek Mounds"
 subtitle: "Cultural Heritage/Resource Management and Cartography"
-layout: page
+layout: project
 hide: true
 ---
 
