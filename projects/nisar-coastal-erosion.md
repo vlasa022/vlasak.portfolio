@@ -1,7 +1,7 @@
 ---
 title: NISAR Satellite Data for Coastal Erosion Detection
 subtitle: Remote Sensing & Radar Analysis
-layout: page
+layout: project
 hide: true
 ---
 
