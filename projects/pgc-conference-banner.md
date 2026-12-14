@@ -1,7 +1,7 @@
 ---
 title: "Polar Geospatial Center: Conference Banner Design"
 subtitle: "3D Terrain Visualization & Cartographic Design"
-layout: page
+layout: project
 hide: true
 ---
 
