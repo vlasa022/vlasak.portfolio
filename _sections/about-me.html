@@ -10,68 +10,129 @@ order: 2
   My academic work focuses on applying GIS, remote sensing, spatial analysis, and geospatial data management to support research, resource stewardship, preservation, and conservation.</p>
 <p><em>Student Organizations & Professional Development Group Activity: GIS Student Organization (GISSO) and GIS/LIS' Women in GIS</em></p>
 
-<!-- Stengths section use google Gemini for coding support: -->
+
+<!-- Strengths section (coding support: Google Gemini) -->
 <hr style="margin: 2.5em 0 2em 0;" />
+
+<style>
+  .hex-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: clamp(12px, 2vw, 20px);
+    margin-bottom: 3em;
+  }
+
+  .hex-card {
+    /* Scales smoothly between 155px on mobile and 215px on desktop */
+    width: clamp(155px, 28vw, 215px);
+    /* Keeps the exact hexagon proportion as width changes */
+    aspect-ratio: 204 / 235;
+    box-sizing: border-box;
+    background: #1d242a;
+    color: #ffffff;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Percentage padding scales down on smaller screens so text stays inside */
+    padding: 22% 9% 18% 9%;
+    container-type: inline-size;
+  }
+
+  .hex-domain {
+    font-size: clamp(9px, 5.5cqi, 12px);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+
+  .hex-title {
+    color: #ffffff;
+    margin: 4% 0 5% 0;
+    font-size: clamp(14px, 9.5cqi, 20px);
+    line-height: 1.15;
+  }
+
+  .hex-desc {
+    font-size: clamp(10.5px, 6.2cqi, 13.5px);
+    line-height: 1.32;
+    margin: 0;
+    color: #dce4ec;
+  }
+
+  .tech-grid {
+    display: grid;
+    /* Lowers min-width slightly so very narrow phones don't overflow */
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 20px;
+    text-align: left;
+  }
+</style>
 
 <h3>Top 5 CliftonStrengths</h3>
 <p style="margin-bottom: 1.5em;">How I collaborate and solve spatial problems:</p>
 
 <!-- Hexagonal Honeycomb Row -->
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-bottom: 3em;">
+<div class="hex-grid">
 
-  <!-- 1. Harmony (Relationship Building - Intro Button Teal #8ebebc) -->
-  <div style="width: 204px; height: 235px; box-sizing: border-box; background: #1d242a; color: #ffffff; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; padding: 54px 18px 45px 18px; border-top: 5px solid #8ebebc;">
-    <span style="font-size: 0.65em; text-transform: uppercase; letter-spacing: 1.4px; color: #8ebebc; font-weight: bold; line-height: 1.2;">Relationship</span>
-    <h4 style="color: #ffffff; margin: 5px 0 7px 0; font-size: 1.12em; line-height: 1.2;">Harmony</h4>
-    <p style="font-size: 0.70em; line-height: 1.35; margin: 0; color: #dce4ec;">Seeks consensus and guides teams toward practical solutions.</p>
+  <!-- 1. Harmony -->
+  <div class="hex-card" style="border-top: 5px solid #8ebebc;">
+    <span class="hex-domain" style="color: #8ebebc;">Relationship</span>
+    <h4 class="hex-title">Harmony</h4>
+    <p class="hex-desc">Seeks consensus and guides teams toward practical solutions.</p>
   </div>
 
-  <!-- 2. Relator (Relationship Building - Intro Button Teal #8ebebc) -->
-  <div style="width: 204px; height: 235px; box-sizing: border-box; background: #1d242a; color: #ffffff; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; padding: 54px 18px 45px 18px; border-top: 5px solid #8ebebc;">
-    <span style="font-size: 0.65em; text-transform: uppercase; letter-spacing: 1.4px; color: #8ebebc; font-weight: bold; line-height: 1.2;">Relationship</span>
-    <h4 style="color: #ffffff; margin: 5px 0 7px 0; font-size: 1.12em; line-height: 1.2;">Relator</h4>
-    <p style="font-size: 0.70em; line-height: 1.35; margin: 0; color: #dce4ec;">Thrives by building genuine, trusting relationships with peers.</p>
+  <!-- 2. Relator -->
+  <div class="hex-card" style="border-top: 5px solid #8ebebc;">
+    <span class="hex-domain" style="color: #8ebebc;">Relationship</span>
+    <h4 class="hex-title">Relator</h4>
+    <p class="hex-desc">Thrives by building genuine, trusting relationships with peers.</p>
   </div>
 
-  <!-- 3. Focus (Executing - Foggy Pink-Leaning Mauve/Slate #938694) -->
-  <div style="width: 204px; height: 235px; box-sizing: border-box; background: #1d242a; color: #ffffff; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; padding: 54px 18px 45px 18px; border-top: 5px solid #938694;">
-    <span style="font-size: 0.65em; text-transform: uppercase; letter-spacing: 1.4px; color: #b8a8b9; font-weight: bold; line-height: 1.2;">Executing</span>
-    <h4 style="color: #ffffff; margin: 5px 0 7px 0; font-size: 1.12em; line-height: 1.2;">Focus</h4>
-    <p style="font-size: 0.70em; line-height: 1.35; margin: 0; color: #dce4ec;">Sets priorities and follows through. Keeps deadlines on track.</p>
+  <!-- 3. Focus -->
+  <div class="hex-card" style="border-top: 5px solid #938694;">
+    <span class="hex-domain" style="color: #b8a8b9;">Executing</span>
+    <h4 class="hex-title">Focus</h4>
+    <p class="hex-desc">Sets priorities and follows through. Keeps deadlines on track.</p>
   </div>
 
-  <!-- 4. Maximizer (Influencing - Intro Hillside Green #748244) -->
-  <div style="width: 204px; height: 235px; box-sizing: border-box; background: #1d242a; color: #ffffff; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; padding: 54px 18px 45px 18px; border-top: 5px solid #748244;">
-    <span style="font-size: 0.65em; text-transform: uppercase; letter-spacing: 1.4px; color: #9db05c; font-weight: bold; line-height: 1.2;">Influencing</span>
-    <h4 style="color: #ffffff; margin: 5px 0 7px 0; font-size: 1.12em; line-height: 1.2;">Maximizer</h4>
-    <p style="font-size: 0.70em; line-height: 1.35; margin: 0; color: #dce4ec;">Recognizes untapped potential and seeks to amplify results.</p>
+  <!-- 4. Maximizer -->
+  <div class="hex-card" style="border-top: 5px solid #748244;">
+    <span class="hex-domain" style="color: #9db05c;">Influencing</span>
+    <h4 class="hex-title">Maximizer</h4>
+    <p class="hex-desc">Recognizes untapped potential and seeks to amplify results.</p>
   </div>
 
-  <!-- 5. Activator (Influencing - Intro Hillside Green #748244) -->
-  <div style="width: 204px; height: 235px; box-sizing: border-box; background: #1d242a; color: #ffffff; clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); display: flex; flex-direction: column; justify-content: flex-start; align-items: center; text-align: center; padding: 54px 18px 45px 18px; border-top: 5px solid #748244;">
-    <span style="font-size: 0.65em; text-transform: uppercase; letter-spacing: 1.4px; color: #9db05c; font-weight: bold; line-height: 1.2;">Influencing</span>
-    <h4 style="color: #ffffff; margin: 5px 0 7px 0; font-size: 1.12em; line-height: 1.2;">Activator</h4>
-    <p style="font-size: 0.70em; line-height: 1.35; margin: 0; color: #dce4ec;">Turns ideas into immediate action. Quick to launching projects.</p>
+  <!-- 5. Activator -->
+  <div class="hex-card" style="border-top: 5px solid #748244;">
+    <span class="hex-domain" style="color: #9db05c;">Influencing</span>
+    <h4 class="hex-title">Activator</h4>
+    <p class="hex-desc">Turns ideas into immediate action. Quick to launching projects.</p>
   </div>
 
 </div>
+
 <h3>Technical Strengths</h3>
 
 <!-- Chamfered / Angled-Corner Technical Cards -->
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; text-align: left;">
+<div class="tech-grid">
 
   <div style="background: #f4f6f8; padding: 1.4em; border-left: 6px solid #9b948c; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);">
-    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-globe"></span> GIS, Cartography & Data</h4>
+    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-globe"></span> GIS, Cartography &amp; Data</h4>
     <p style="font-size: 0.9em; margin: 0; line-height: 1.5;">ArcGIS Pro, ArcGIS Online, ArcGIS Field Maps, Survey123, Experience Builder, Geodatabase Design, Spatial Statistics</p>
   </div>
 
   <div style="background: #f4f6f8; padding: 1.4em; border-left: 6px solid #9b948c; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);">
-    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-database"></span> Remote Sensing & Field Tech</h4>
+    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-database"></span> Remote Sensing &amp; Field Tech</h4>
     <p style="font-size: 0.9em; margin: 0; line-height: 1.5;">Satellite Imagery, GPS Surveys, Photogrammetry, Electromagnetic Resistivity, Ground Penetrating Radar, Magnetometry, Thermal Radar</p>
   </div>
 
   <div style="background: #f4f6f8; padding: 1.4em; border-left: 6px solid #9b948c; clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);">
-    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-code"></span> Programming & Workflows</h4>
+    <h4 style="margin-bottom: 0.5em; color: #6f6962;"><span class="icon fa-code"></span> Programming &amp; Workflows</h4>
     <p style="font-size: 0.9em; margin: 0; line-height: 1.5;">Python, Java, Archival Digitization, Regulatory Documentation</p>
   </div>
 
