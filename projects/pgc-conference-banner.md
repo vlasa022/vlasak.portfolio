@@ -4,7 +4,7 @@ subtitle: "3D Terrain Visualization & Cartographic Design"
 layout: project
 hide: true
 ---
-
+<!-- Column style layout designed with Gemini coding support -->
 <div style="display: flex; flex-wrap: wrap; gap: 2.5em; align-items: flex-start; margin-top: 1.5em;">
 
   <!-- Left Column: Conference Banner Photo -->
