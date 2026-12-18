@@ -34,7 +34,7 @@ hide: true
       <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekThermalDrone.JPG' | relative_url }}" alt="Thermal drone operation" style="width: 100%; height: 700px; object-fit: cover; object-position: center; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
-          Slide 3: Thermal drone operation for organic material density feature spot identification and analysis. 
+          Slide 3: Thermal drone operation for detection of organic material feature spots (i.e. high water concentration). 
         </p>
       </div>
 
