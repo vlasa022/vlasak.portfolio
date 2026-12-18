@@ -75,20 +75,13 @@ hide: true
     <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Project Overview:</h3>
     <p style="margin-bottom: 1.2em;">In the Summer of 2024, I participated in an archaeological field school run by Minnesota State University, Mankato in partnership with the Prairie Island Indian Community at the Bell Creek Site Complex. At the time, I was pursuing archaeology as my primary career focus with GIS as a sub-interest. I selected this field school specifically for the opportunity to work hands-on with newly obtained geophysical remote sensing equipment, including electromagnetic resistivity and magnetometry instruments. In the following spring of my senior year, I built upon this fieldwork for my undergraduate capstone project, preparing a formal National Register of Historic Places (NRHP) nomination and supporting cartographic figures for the Bell Creek Site Complex.</p>
 
-    <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Techniques &amp; Skills Implemented:</h3>
-    <ul style="margin-bottom: 1.2em; padding-left: 1.2em;">
-      <li style="margin-bottom: 0.5em;"><strong>Near-Surface Geophysical Remote Sensing:</strong> Operated and supported electromagnetic resistivity and magnetometry survey work alongside Tribal partners and academic researchers to remotely detect and map subsurface archaeological features across the survey area.</li>
-      <li style="margin-bottom: 0.5em;"><strong>Tribal Collaboration & Cultural Stewardship:</strong> Worked directly alongside members of the Prairie Island Indian Community on Tribally owned ancestral land, prioritizing non-destructive survey methods aligned with descendant community goals.</li>
-      <li style="margin-bottom: 0.5em;"><strong>Regulatory Cartography &amp; Map Design:</strong> Produced publication-grade GIS maps illustrating survey boundaries, geophysical anomalies, and site context formatted to federal NRHP and Minnesota State Historic Preservation Office (MN SHPO) standards.</li>
-    </ul>
+    <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Capstone Cartography & Historic District Nomination:</h3>
+    <p style="margin-bottom: 1.2em;">My capstone maps were designed to support nominating the Bell Creek site complex as a unified NRHP Historic District rather than isolated archaeological components. The maps visually grouped the site's upper village, lower village, and mound group. The figures aimed to illustrate how the natural geographic features, specifically the terraced landscape and adjacent waterway, were purposefully integrated into the organization of domestic living areas and mound spaces. This deliberate spatial layout reflects a settlement pattern distinctive to Late Woodland communities found exclusively in the associated region. As a result, it was argued that the natural landscape served as an unique architectural element element and supported qualifying the district under NRHP Criterion C (notable Design/Construction).</p>
 
     <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Tools &amp; Data Sources:</h3>
-    <p style="margin-bottom: 1.2em;"><strong>Software:</strong> ArcGIS Pro, Geophysical Processing Software<br>
-    <strong>Field Instrumentation:</strong> Electromagnetic Resistivity Meter, Magnetometer, Survey-Grade GPS<br>
-    <strong>Data &amp; Archives:</strong> Prairie Island Indian Community &amp; MSU Mankato geophysical survey datasets, MN SHPO archaeological site records, historical archival documentation</p>
+    <p style="margin-bottom: 1.2em;"><strong>Field Instrumentation:</strong> Electromagnetic Resistivity Meter, Magnetometer, Ground Penetrating Radar, Total Station Point</p>
 
-    <p style="font-size: 0.85em; color: #666; font-style: italic; border-top: 1px solid #e0e0e0; padding-top: 0.8em; margin-bottom: 0;">
-      <strong>Note on Archaeological Site Confidentiality:</strong> To protect cultural resources from damage or disturbance, especially since the National Register of Historic Places application has not yet been formally submitted or published through the Minnesota State Historic Preservation Office (MN SHPO), the maps made for my capstone, containing sensitive locational data, will remain confidential and are omitted from this portfolio.
+    <p style="font-size: 0.85em; color: #666; font-style: italic; border-top: 1px solid #e0e0e0; padding-top: 0.8em; margin-bottom: 0;"> <strong>Note on Archaeological Site Confidentiality:</strong> To protect cultural resources from damage or disturbance, especially since the National Register of Historic Places application has not yet been formally submitted or published through the Minnesota State Historic Preservation Office (MN SHPO), the maps made for my capstone, containing sensitive locational data, will remain confidential and are omitted from this portfolio.
     </p>
   </div>
 
