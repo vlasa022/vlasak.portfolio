@@ -42,7 +42,7 @@ hide: true
       <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekBurin.JPG' | relative_url }}" alt="Lithic artifact: Burin" style="width: 100%; height: auto; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
-          Slide 3: Lithic artifact found at Belle Creek in Spring of 2024: burin. 
+          Slide 4: Lithic artifact found at Belle Creek in Spring of 2024: burin. 
         </p>
       </div>
 
@@ -50,7 +50,7 @@ hide: true
       <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekDecoratedPottery.JPG' | relative_url }}" alt="Ceramic artifact: Decorated Pottery" style="width: 100%; height: auto; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
-          Slide 3: Ceramic artifact found at Belle Creek in Spring of 2024: decorated pottery sherd. 
+          Slide 5: Ceramic artifact found at Belle Creek in Spring of 2024: decorated pottery sherd. 
         </p>
       </div>
 
