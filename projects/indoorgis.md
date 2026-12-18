@@ -36,7 +36,7 @@ hide: true
     <strong>Data &amp; Imagery:</strong> University of Minnesota U Services — campus floor plan data, team-collected indoor imagery</p>
 
     <p style="font-size: 0.85em; color: #666; font-style: italic; border-top: 1px solid #e0e0e0; padding-top: 0.8em; margin-bottom: 0;">
-      <strong>Note on Data Sensitivity &amp; Access:</strong> Because campus floor plans and interior facility layouts contain sensitive institutional information, the underlying geodatabase, web map, and interactive application remain private property of the University of Minnesota and are not publicly accessible. Written approval was granted by U Services GIS to share a representative screenshot of the viewer interface for portfolio purposes.
+      <strong>Note on Data Sensitivity &amp; Access:</strong> Because campus floor plans and interior facility layouts contain sensitive institutional information, the underlying geodatabase, web map, and interactive application remain private property of the University of Minnesota and are not publicly accessible. Written approval was granted by U Services to share a representative screenshot of the viewer interface for portfolio purposes.
     </p>
   </div>
 
