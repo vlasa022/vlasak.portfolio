@@ -5,10 +5,10 @@ icon: fa-award
 order: 5
 ---
 
-### Certificates and Training
+### Certificates
 
 **NASA ARSET:** Harnessing NISAR: Next-Generation Radar Observations for Earth Applications<br>**ESRI Academy:** Transcript for ~20 ESRI Academy Training Courses
 
-### Awards & Honors
+### Awards
 
 -
