@@ -9,7 +9,7 @@ hide: true
 <div style="margin-top: 1.5em;">
 
   <!-- Top Section: Interactive Photo Slideshow Deck -->
-  <div id="field-school-carousel" tabindex="0" aria-label="Project photo slideshow" style="position: relative; width: 75%; max-width: 100%; margin: 0 auto 2em auto; outline: none;">
+  <div id="field-school-carousel" tabindex="0" aria-label="Project photo slideshow" style="position: relative; width: 90%; max-width: 100%; margin: 0 auto 2em auto; outline: none;">
     
     <!-- Slides Container -->
     <div style="position: relative; overflow: hidden; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); background: #1e1e1e;">
