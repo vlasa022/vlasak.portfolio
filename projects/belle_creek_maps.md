@@ -55,8 +55,8 @@ hide: true
       </div>
 
       <!-- Previous / Next Arrow Buttons -->
-      <button type="button" onclick="changeSlide(-1)" aria-label="Previous photo" style="position: absolute; top: 45%; left: 12px; transform: translateY(-50%); background: rgba(0, 0, 0, 0.55); color: #fff; border: none; border-radius: 50%; width: 38px; height: 38px; font-size: 1.1em; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#10094;</button>
-      <button type="button" onclick="changeSlide(1)" aria-label="Next photo" style="position: absolute; top: 45%; right: 12px; transform: translateY(-50%); background: rgba(0, 0, 0, 0.55); color: #fff; border: none; border-radius: 50%; width: 38px; height: 38px; font-size: 1.1em; cursor: pointer; display: flex; align-items: center; justify-content: center;">&#10095;</button>
+      <button type="button" onclick="changeSlide(-1)" aria-label="Previous photo" style="position: absolute; top: 45%; left: 12px; transform: translateY(-50%); background: transparent; color: #fff; border: none; padding: 8px; font-size: 1.6em; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8); cursor: pointer;">&#10094;</button>
+      <button type="button" onclick="changeSlide(1)" aria-label="Next photo" style="position: absolute; top: 45%; right: 12px; transform: translateY(-50%); background: transparent; color: #fff; border: none; padding: 8px; font-size: 1.6em; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.8); cursor: pointer;">&#10095;</button>
     </div>
 
     <!-- Dot Indicators & Keyboard Hint -->
