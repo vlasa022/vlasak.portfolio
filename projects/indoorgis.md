@@ -1,6 +1,6 @@
 ---
 title: "Indoor GIS: 360 Imagery Viewer"
-subtitle: "Asset Management and Workflow Design"
+subtitle: "Asset and Project Management"
 layout: project
 hide: true
 ---
