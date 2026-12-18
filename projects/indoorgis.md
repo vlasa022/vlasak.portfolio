@@ -5,15 +5,12 @@ layout: project
 hide: true
 ---
 
-<!-- Single-column layout: Full-width hero image above project details -->
+<!-- Single-column layout: Centered hero image above project details -->
 <div style="margin-top: 1.5em;">
 
-  <!-- Top Section: Full-Width Application Screenshot -->
+  <!-- Top Section: Application Screenshot (1/3 smaller, non-clickable) -->
   <div style="width: 100%; margin-bottom: 2em;">
-    <a href="{{ 'assets/images/GIS8501_FloorAware360Imagery.png' | relative_url }}" target="_blank">
-      <img src="{{ 'assets/images/GIS8501_FloorAware360Imagery.png' | relative_url }}" alt="360 Indoor Imagery Experience Builder Application" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block;" />
-    </a>
-    <p style="font-size: 0.8em; color: #777; text-align: center; margin-top: 0.6em;">Click image to view full resolution</p>
+    <img src="{{ 'assets/images/GIS8501_FloorAware360Imagery.png' | relative_url }}" alt="360 Indoor Imagery Experience Builder Application" style="width: 67%; max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block; margin: 0 auto;" />
   </div>
 
   <!-- Bottom Section: Project Details -->
