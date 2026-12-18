@@ -10,7 +10,7 @@ hide: true
   <!-- Left Column: Conference Banner Photo -->
   <div style="flex: 1 1 320px; max-width: 420px;">
     <a href="{{ '/assets/images/final_print4_reduced_size.jpg' | relative_url }}" target="_blank">
-      <img src="{{ '/assets/images/final_print4_reduced_size.jpg' | relative_url }}" alt="Polar Geospatial Center Conference Banner Design featuring the Sentinel Range in the Ellsworth Mountains" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block;" />
+      <img src="{{ 'assets/images/final_banner_reduced_size.jpg' | relative_url }}" alt="Polar Geospatial Center Conference Banner Design featuring the Sentinel Range in the Ellsworth Mountains" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block;" />
     </a>
     <p style="font-size: 0.8em; color: #777; text-align: center; margin-top: 0.6em;">Click banner to view full resolution</p>
   </div>
