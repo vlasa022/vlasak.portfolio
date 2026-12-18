@@ -8,7 +8,7 @@ hide: true
 
   <!-- Top Section: Application Screenshot -->
   <div style="width: 100%; margin-bottom: 2em;">
-    <img src="{{ 'assets/images/GIS8501_FloorAware360Imagery.png' | relative_url }}" alt="360 Indoor Imagery Experience Builder Application" style="width: 67%; max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block; margin: 0 auto;" />
+    <img src="{{ 'assets/images/GIS8501_FloorAware360Imagery.png' | relative_url }}" alt="360 Indoor Imagery Experience Builder Application" style="width: 75%; max-width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15); display: block; margin: 0 auto;" />
   </div>
 
   <!-- Bottom Section: Project Details -->
