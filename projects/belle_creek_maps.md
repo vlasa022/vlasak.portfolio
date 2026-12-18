@@ -77,10 +77,8 @@ hide: true
 
     <h3 style="margin-bottom: 0.4em; font-size: 1.25em;">Techniques &amp; Skills Implemented:</h3>
     <ul style="margin-bottom: 1.2em; padding-left: 1.2em;">
-      <li style="margin-bottom: 0.5em;"><strong>Near-Surface Geophysical Remote Sensing:</strong> Operated electromagnetic resistivity and magnetometry instrumentation alongside Tribal partners and academic researchers to non-invasively detect and map subsurface archaeological features across the survey area.</li>
-      <li style="margin-bottom: 0.5em;"><strong>Tribal Collaboration &amp; Cultural Stewardship:</strong> Worked directly alongside members of the Prairie Island Indian Community on Tribally owned ancestral land, prioritizing non-destructive survey methods aligned with descendant community goals.</li>
-      <li style="margin-bottom: 0.5em;"><strong>Archaeological Field Survey &amp; Spatial Recording:</strong> Established survey grids, recorded spatial control points, and documented surface and subsurface findings in accordance with Minnesota archaeological field standards.</li>
-      <li style="margin-bottom: 0.5em;"><strong>NRHP Nomination Research &amp; Regulatory Documentation:</strong> Synthesized field survey results, geophysical interpretations, archival records, and historical context during my senior capstone to draft a National Register of Historic Places application for the Bell Creek site complex.</li>
+      <li style="margin-bottom: 0.5em;"><strong>Near-Surface Geophysical Remote Sensing:</strong> Operated and supported electromagnetic resistivity and magnetometry survey work alongside Tribal partners and academic researchers to remotely detect and map subsurface archaeological features across the survey area.</li>
+      <li style="margin-bottom: 0.5em;"><strong>Tribal Collaboration & Cultural Stewardship:</strong> Worked directly alongside members of the Prairie Island Indian Community on Tribally owned ancestral land, prioritizing non-destructive survey methods aligned with descendant community goals.</li>
       <li style="margin-bottom: 0.5em;"><strong>Regulatory Cartography &amp; Map Design:</strong> Produced publication-grade GIS maps illustrating survey boundaries, geophysical anomalies, and site context formatted to federal NRHP and Minnesota State Historic Preservation Office (MN SHPO) standards.</li>
     </ul>
 
@@ -90,7 +88,7 @@ hide: true
     <strong>Data &amp; Archives:</strong> Prairie Island Indian Community &amp; MSU Mankato geophysical survey datasets, MN SHPO archaeological site records, historical archival documentation</p>
 
     <p style="font-size: 0.85em; color: #666; font-style: italic; border-top: 1px solid #e0e0e0; padding-top: 0.8em; margin-bottom: 0;">
-      <strong>Note on Archaeological Site Confidentiality:</strong> To protect cultural resources from looting or disturbance—and because the National Register of Historic Places application has not yet been formally submitted or published through the Minnesota State Historic Preservation Office (MN SHPO)—all exact site coordinates, boundary maps, and sensitive locational data for the Bell Creek site complex remain confidential and are omitted from this portfolio.
+      <strong>Note on Archaeological Site Confidentiality:</strong> To protect cultural resources from damage or disturbance, especially since the National Register of Historic Places application has not yet been formally submitted or published through the Minnesota State Historic Preservation Office (MN SHPO), the maps made for my capstone, containing sensitive locational data, will remain confidential and are omitted from this portfolio.
     </p>
   </div>
 
