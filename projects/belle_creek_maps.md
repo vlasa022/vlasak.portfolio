@@ -32,21 +32,13 @@ hide: true
 
       <!-- Slide 3 -->
       <div class="carousel-slide" style="display: none;">
-        <img src="{{ 'assets/images/BelleCreek_XUs.HEIC' | relative_url }}" alt="Belle Creek open excavation units" style="width: 100%; height: auto; display: block;" />
-        <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
-          Slide 3: Open excavation units at the beginning of Summer 2024.
-        </p>
-      </div>
-
-      <!-- Slide 4 -->
-      <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekThermalDrone.JPG' | relative_url }}" alt="Thermal drone operation" style="width: 100%; height: auto; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
           Slide 3: Thermal drone organic material density feature spot identification and analysis. 
         </p>
       </div>
 
-      <!-- Slide 5 -->
+      <!-- Slide 4 -->
       <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekBurin.JPG' | relative_url }}" alt="Lithic artifact: Burin" style="width: 100%; height: auto; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
@@ -54,7 +46,7 @@ hide: true
         </p>
       </div>
 
-      <!-- Slide 6 -->
+      <!-- Slide 5 -->
       <div class="carousel-slide" style="display: none;">
         <img src="{{ 'assets/images/BelleCreekDecoratedPottery.JPG' | relative_url }}" alt="Ceramic artifact: Decorated Pottery" style="width: 100%; height: auto; display: block;" />
         <p style="margin: 0; padding: 0.65em 1em; background: rgba(0, 0, 0, 0.72); color: #f1f1f1; font-size: 0.8em; text-align: center;">
