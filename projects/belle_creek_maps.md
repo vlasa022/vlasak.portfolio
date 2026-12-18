@@ -5,7 +5,7 @@ layout: project
 hide: true
 ---
 <!-- Used gemini to help write the code for the photo slidedeck -->
-<!-- Single-column layout: Interactive photo slideshow deck above project details -->
+<!-- Interactive photo slideshow deck -->
 <div style="margin-top: 1.5em;">
 
   <!-- Top Section: Interactive Photo Slideshow Deck -->
@@ -64,6 +64,8 @@ hide: true
       <span class="carousel-dot" onclick="goToSlide(0)" style="display: inline-block; width: 9px; height: 9px; margin: 0 4px; background: #6f6962; border-radius: 50%; cursor: pointer;"></span>
       <span class="carousel-dot" onclick="goToSlide(1)" style="display: inline-block; width: 9px; height: 9px; margin: 0 4px; background: #ccc; border-radius: 50%; cursor: pointer;"></span>
       <span class="carousel-dot" onclick="goToSlide(2)" style="display: inline-block; width: 9px; height: 9px; margin: 0 4px; background: #ccc; border-radius: 50%; cursor: pointer;"></span>
+      <span class="carousel-dot" onclick="goToSlide(3)" style="display: inline-block; width: 9px; height: 9px; margin: 0 4px; background: #ccc; border-radius: 50%; cursor: pointer;"></span>
+      <span class="carousel-dot" onclick="goToSlide(4)" style="display: inline-block; width: 9px; height: 9px; margin: 0 4px; background: #ccc; border-radius: 50%; cursor: pointer;"></span>
       <p style="font-size: 0.78em; color: #777; margin-top: 0.35em; margin-bottom: 0;">Use arrows or &larr; / &rarr; keys to browse photos</p>
     </div>
   </div>
