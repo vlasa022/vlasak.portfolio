@@ -6,7 +6,7 @@ hide: true
 ---
 <!-- Used gemini to help write the code for the photo slidedeck -->
 <!-- Interactive photo slideshow deck -->
-<div style="margin-top: 1.5em;">
+<div style="margin-top: 1em;">
 
   <!-- Top Section: Interactive Photo Slideshow Deck -->
   <div id="field-school-carousel" tabindex="0" aria-label="Project photo slideshow" style="position: relative; width: 75%; max-width: 100%; margin: 0 auto 2em auto; outline: none;">
